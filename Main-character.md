@@ -1,0 +1,1 @@
+Main character born in unknown location and left at crech by unknown genitors. As a Non-Madgs, has special rights because of false conception about Original Wars. #thinkaboutthat
